@@ -1,5 +1,5 @@
 {
-  version = "6.35.2.7075";
-  url = "https://github.com/QaisAlsaid/fdm-nix/releases/download/v6.35.2.7075/freedownloadmanager.deb";
-  hash = "sha256-gC1+fD+twEDAn8XGSjr1MJaw+jQiexFDGi9VOltzU6k=";
+  version = "6.36.0.7128";
+  url = "https://github.com/QaisAlsaid/fdm-nix/releases/download/v6.36.0.7128/freedownloadmanager.deb";
+  hash = "sha256-XLFyp12RtIuDC1JO/sojFXk0WJX833bVesaocwi9CDI=";
 }
